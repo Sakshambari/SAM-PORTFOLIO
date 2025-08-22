@@ -1,0 +1,29 @@
+
+:root{
+  --bg:#0f1724;
+  --muted: rgba(255,255,255,0.65);
+  --accent-1: #7c3aed;
+  --accent-2: #06b6d4;
+  --glass: rgba(255,255,255,0.03);
+  --radius: 14px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 600px at 10% 10%, rgba(124,58,237,0.06), transparent), radial-gradient(900px 400px at 90% 90%, rgba(6,182,212,0.03), transparent), var(--bg);color:#e6eef8;min-height:100vh}
+.container{max-width:1000px;margin:36px auto;padding:20px}
+.header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mark{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:800;color:white}
+nav a{color:var(--muted);text-decoration:none;margin-left:12px;padding:8px;border-radius:10px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:var(--radius);box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+.grid{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start;margin-top:18px}
+.hero h1{margin:0;font-size:28px}
+.muted{color:var(--muted)}
+.skills .bar{height:10px;background:rgba(255,255,255,0.03);border-radius:999px;overflow:hidden;margin-top:6px}
+.skills .bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent-1),var(--accent-2))}
+.projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:12px}
+.project{padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);background:rgba(255,255,255,0.01)}
+.footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px}
+@media (max-width:880px){.grid{grid-template-columns:1fr}.projects-grid{grid-template-columns:1fr}nav{display:none}}
+a.btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:white;text-decoration:none}
+.header-right{display:flex;gap:8px;align-items:center}
