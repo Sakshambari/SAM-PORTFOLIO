@@ -19,8 +19,6 @@ nav a{color:var(--muted);text-decoration:none;margin-left:12px;padding:8px;borde
 .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start;margin-top:18px}
 .hero h1{margin:0;font-size:28px}
 .muted{color:var(--muted)}
-.skills .bar{height:10px;background:rgba(255,255,255,0.03);border-radius:999px;overflow:hidden;margin-top:6px}
-.skills .bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent-1),var(--accent-2))}
 .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:12px}
 .project{padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);background:rgba(255,255,255,0.01)}
 .footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px}
